@@ -1,7 +1,7 @@
 {
-  "revision": 32,
+  "revision": 33,
   "source": "official commission websites",
-  "fetched_at": "2026-12-14T00:47:23.077Z",
+  "fetched_at": "2026-12-14T15:32:46.752Z",
   "sources": [
     {
       "id": "ssc",
@@ -10,8 +10,8 @@
       "homepage": "https://ssc.gov.in/",
       "status": "ok",
       "rows": 16,
-      "checked_at": "2026-12-14T00:47:02.928Z",
-      "elapsed_ms": 1732
+      "checked_at": "2026-12-14T15:32:27.866Z",
+      "elapsed_ms": 1433
     },
     {
       "id": "upsc",
@@ -20,8 +20,8 @@
       "homepage": "https://www.upsc.gov.in",
       "status": "empty",
       "rows": 8,
-      "checked_at": "2026-12-14T00:47:05.340Z",
-      "elapsed_ms": 2411
+      "checked_at": "2026-12-14T15:32:29.114Z",
+      "elapsed_ms": 1248
     },
     {
       "id": "ibps",
@@ -30,9 +30,9 @@
       "homepage": "https://www.ibps.in",
       "status": "unavailable",
       "rows": 0,
-      "checked_at": "2026-12-14T00:47:10.582Z",
-      "elapsed_ms": 5242,
-      "reason": "read ECONNRESET"
+      "checked_at": "2026-12-14T15:32:34.590Z",
+      "elapsed_ms": 5476,
+      "reason": "timeout"
     },
     {
       "id": "tnpsc",
@@ -41,8 +41,8 @@
       "homepage": "https://www.tnpsc.gov.in",
       "status": "ok",
       "rows": 10,
-      "checked_at": "2026-12-14T00:47:12.587Z",
-      "elapsed_ms": 2005
+      "checked_at": "2026-12-14T15:32:36.264Z",
+      "elapsed_ms": 1674
     },
     {
       "id": "railways",
@@ -51,12 +51,38 @@
       "homepage": "https://rrbchennai.gov.in",
       "status": "unavailable",
       "rows": 0,
-      "checked_at": "2026-12-14T00:47:23.076Z",
-      "elapsed_ms": 10488,
+      "checked_at": "2026-12-14T15:32:46.751Z",
+      "elapsed_ms": 10487,
       "reason": "fetch failed"
     }
   ],
   "updates": [
+    {
+      "exam_id": "nri55c0igljht25_dev6cen4m7mtzgbbehho9",
+      "category": "ssc",
+      "exam_name": "Combined Hindi Translators Examination, 2025: Declaration of Final Result",
+      "context": "Official PDF \u00b7 0.6 MB",
+      "status": "result_out",
+      "published_at": "2026-12-14T13:15:11.320Z",
+      "source": "ssc.gov.in",
+      "source_id": "ssc",
+      "official_pdf": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Final%20Result_Write-Up_CHTE_2025_14122026.pdf",
+      "pdf_size": "0.6 MB",
+      "index_attempted_at": "2026-12-14T15:32:49.561357+00:00",
+      "index_skipped": "writeup"
+    },
+    {
+      "exam_id": "nri55c0igljht25_dv6n5wpit500ieriqdi9o",
+      "category": "ssc",
+      "exam_name": "Combined Hindi Translators Examination, 2025 (Final Result): List of Candidates in Roll Numbe\u2026",
+      "context": "Multi-part list \u2014 indexing paused",
+      "status": "admit_card_live",
+      "published_at": "2026-12-14T13:14:15.714Z",
+      "source": "ssc.gov.in",
+      "source_id": "ssc",
+      "official_pdf": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/Final%20Result_Write-Up_CHTE_Section.pdf",
+      "index_skipped": "multi-part list (2 attachments)"
+    },
     {
       "exam_id": "bxtirqg6pmwje26_lwakzde8cc3my8uoounkp",
       "category": "ssc",
@@ -146,18 +172,6 @@
       "pdf_size": "0.3 MB"
     },
     {
-      "exam_id": "bxtirqg6pmwje26_o426fheoi6b23wairdt3k",
-      "category": "ssc",
-      "exam_name": "Junior Engineer Examination, 2026: Uploading of Tentative Answer Keys along with Candidates\u2019 \u2026",
-      "context": "Answer key released",
-      "status": "answer_key",
-      "published_at": "2026-11-19T12:47:25.161Z",
-      "source": "ssc.gov.in",
-      "source_id": "ssc",
-      "official_pdf": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Tentative%20answer%20key%20of%20JE_2026_P_1_19112026.pdf",
-      "pdf_size": "0.2 MB"
-    },
-    {
       "exam_id": "upsc_whats_new_civil_services_main_examination_20_016429",
       "category": "upsc",
       "exam_name": "Written Result (with name): Civil Services (Main) Examination, 2026",
@@ -172,7 +186,7 @@
       "index_version": "925cac9b6eca",
       "roll_count": 2526,
       "index_built_at": "2026-11-18T13:52:33.458294+00:00",
-      "index_attempted_at": "2026-12-14T00:47:26.553184+00:00",
+      "index_attempted_at": "2026-12-14T15:32:50.972487+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -190,7 +204,7 @@
       "index_version": "69124eb1ba08",
       "roll_count": 2526,
       "index_built_at": "2026-11-18T13:52:44.310147+00:00",
-      "index_attempted_at": "2026-12-14T00:47:26.952539+00:00",
+      "index_attempted_at": "2026-12-14T15:32:51.349560+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -208,7 +222,7 @@
       "index_version": "a7f78aa2e437",
       "roll_count": 8956,
       "index_built_at": "2026-11-18T13:52:49.530849+00:00",
-      "index_attempted_at": "2026-12-14T00:47:27.298551+00:00",
+      "index_attempted_at": "2026-12-14T15:32:51.819446+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -226,7 +240,7 @@
       "index_version": "cc8869a512e9",
       "roll_count": 181,
       "index_built_at": "2026-11-18T13:52:52.663539+00:00",
-      "index_attempted_at": "2026-12-14T00:47:27.649644+00:00",
+      "index_attempted_at": "2026-12-14T15:32:52.230205+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -244,7 +258,7 @@
       "index_version": "b0d23d22572d",
       "roll_count": 8956,
       "index_built_at": "2026-11-18T13:53:05.137970+00:00",
-      "index_attempted_at": "2026-12-14T00:47:28.021797+00:00",
+      "index_attempted_at": "2026-12-14T15:32:52.597810+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -262,7 +276,7 @@
       "index_version": "d6f2938ee575",
       "roll_count": 66,
       "index_built_at": "2026-11-18T13:53:08.323217+00:00",
-      "index_attempted_at": "2026-12-14T00:47:28.346895+00:00",
+      "index_attempted_at": "2026-12-14T15:32:52.979994+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -280,7 +294,7 @@
       "index_version": "c2d178970830",
       "roll_count": 30,
       "index_built_at": "2026-11-18T13:53:13.012326+00:00",
-      "index_attempted_at": "2026-12-14T00:47:29.121620+00:00",
+      "index_attempted_at": "2026-12-14T15:32:53.361760+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -358,7 +372,7 @@
       "published_at": "2026-09-09T14:44:21.770Z",
       "source": "ssc.gov.in",
       "source_id": "ssc",
-      "official_pdf": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/Typing_qualified_candidates_List1_09092026.pdf",
+      "official_pdf": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/Result_writeup_typing_09092026.pdf",
       "index_skipped": "multi-part list (2 attachments)"
     },
     {
@@ -370,7 +384,7 @@
       "published_at": "2026-09-09T14:36:39.599Z",
       "source": "ssc.gov.in",
       "source_id": "ssc",
-      "official_pdf": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/Steno_qualified_candidates_09092026.pdf",
+      "official_pdf": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/Result_writeup_stenography_09092026.pdf",
       "index_skipped": "multi-part list (2 attachments)"
     },
     {
@@ -394,19 +408,7 @@
       "published_at": "2026-08-17T13:12:01.499Z",
       "source": "ssc.gov.in",
       "source_id": "ssc",
-      "official_pdf": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/ROLL_17082026.pdf",
-      "index_skipped": "multi-part list (2 attachments)"
-    },
-    {
-      "exam_id": "wzeujzxj8ts5z9n_kacgiw0ipnr0ug55z7vov",
-      "category": "ssc",
-      "exam_name": "Multi Tasking (Non-Technical) Staff, and Havaldar (CBIC and CBN) Examination, 2025 : List of \u2026",
-      "context": "Multi-part list \u2014 indexing paused",
-      "status": "result_out",
-      "published_at": "2026-08-03T12:57:35.369Z",
-      "source": "ssc.gov.in",
-      "source_id": "ssc",
-      "official_pdf": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/writeup_mts_03082026.pdf",
+      "official_pdf": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/FRTA_CHSLE_2025_17082026.pdf",
       "index_skipped": "multi-part list (2 attachments)"
     },
     {

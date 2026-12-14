@@ -1,7 +1,7 @@
 {
-  "revision": 31,
+  "revision": 32,
   "source": "official commission websites",
-  "fetched_at": "2026-12-13T08:31:06.322Z",
+  "fetched_at": "2026-12-14T00:47:23.077Z",
   "sources": [
     {
       "id": "ssc",
@@ -10,8 +10,8 @@
       "homepage": "https://ssc.gov.in/",
       "status": "ok",
       "rows": 16,
-      "checked_at": "2026-12-13T08:30:50.779Z",
-      "elapsed_ms": 1187
+      "checked_at": "2026-12-14T00:47:02.928Z",
+      "elapsed_ms": 1732
     },
     {
       "id": "upsc",
@@ -20,19 +20,19 @@
       "homepage": "https://www.upsc.gov.in",
       "status": "empty",
       "rows": 8,
-      "checked_at": "2026-12-13T08:30:52.169Z",
-      "elapsed_ms": 1390
+      "checked_at": "2026-12-14T00:47:05.340Z",
+      "elapsed_ms": 2411
     },
     {
       "id": "ibps",
       "label": "IBPS",
       "category": "banking",
       "homepage": "https://www.ibps.in",
-      "status": "ok",
-      "rows": 1,
-      "checked_at": "2026-12-13T08:30:54.189Z",
-      "elapsed_ms": 2019,
-      "note": "TLS chain completed with a pinned GlobalSign intermediate"
+      "status": "unavailable",
+      "rows": 0,
+      "checked_at": "2026-12-14T00:47:10.582Z",
+      "elapsed_ms": 5242,
+      "reason": "read ECONNRESET"
     },
     {
       "id": "tnpsc",
@@ -41,8 +41,8 @@
       "homepage": "https://www.tnpsc.gov.in",
       "status": "ok",
       "rows": 10,
-      "checked_at": "2026-12-13T08:30:55.834Z",
-      "elapsed_ms": 1645
+      "checked_at": "2026-12-14T00:47:12.587Z",
+      "elapsed_ms": 2005
     },
     {
       "id": "railways",
@@ -51,8 +51,8 @@
       "homepage": "https://rrbchennai.gov.in",
       "status": "unavailable",
       "rows": 0,
-      "checked_at": "2026-12-13T08:31:06.321Z",
-      "elapsed_ms": 10487,
+      "checked_at": "2026-12-14T00:47:23.076Z",
+      "elapsed_ms": 10488,
       "reason": "fetch failed"
     }
   ],
@@ -68,19 +68,6 @@
       "source_id": "ssc",
       "official_pdf": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/JE_Telecommunication_tentative_answer%20key_09122026.pdf",
       "pdf_size": "0.5 MB"
-    },
-    {
-      "exam_id": "ibps_dpa_recruitment_of_aee_and_atm_2026_01_04",
-      "category": "banking",
-      "exam_name": "DPA \u2014 Recruitment of AEE and ATM",
-      "context": "Registration closed 4 Jan 2026",
-      "status": "awaited",
-      "deadline": "2026-01-04",
-      "published_at": "2026-12-05T00:00:00.000Z",
-      "source": "ibps.in",
-      "source_id": "ibps",
-      "official_pdf": null,
-      "official_page": "https://ibpsreg.ibps.in/dpaaaesep26/"
     },
     {
       "exam_id": "j2k7sgab6eu9sh6c_3y05f9ekri4734l7ll64m",
@@ -185,7 +172,7 @@
       "index_version": "925cac9b6eca",
       "roll_count": 2526,
       "index_built_at": "2026-11-18T13:52:33.458294+00:00",
-      "index_attempted_at": "2026-12-13T08:31:06.772770+00:00",
+      "index_attempted_at": "2026-12-14T00:47:26.553184+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -203,7 +190,7 @@
       "index_version": "69124eb1ba08",
       "roll_count": 2526,
       "index_built_at": "2026-11-18T13:52:44.310147+00:00",
-      "index_attempted_at": "2026-12-13T08:31:07.048096+00:00",
+      "index_attempted_at": "2026-12-14T00:47:26.952539+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -221,7 +208,7 @@
       "index_version": "a7f78aa2e437",
       "roll_count": 8956,
       "index_built_at": "2026-11-18T13:52:49.530849+00:00",
-      "index_attempted_at": "2026-12-13T08:31:07.331277+00:00",
+      "index_attempted_at": "2026-12-14T00:47:27.298551+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -239,7 +226,7 @@
       "index_version": "cc8869a512e9",
       "roll_count": 181,
       "index_built_at": "2026-11-18T13:52:52.663539+00:00",
-      "index_attempted_at": "2026-12-13T08:31:07.602618+00:00",
+      "index_attempted_at": "2026-12-14T00:47:27.649644+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -257,7 +244,7 @@
       "index_version": "b0d23d22572d",
       "roll_count": 8956,
       "index_built_at": "2026-11-18T13:53:05.137970+00:00",
-      "index_attempted_at": "2026-12-13T08:31:07.919403+00:00",
+      "index_attempted_at": "2026-12-14T00:47:28.021797+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -275,7 +262,7 @@
       "index_version": "d6f2938ee575",
       "roll_count": 66,
       "index_built_at": "2026-11-18T13:53:08.323217+00:00",
-      "index_attempted_at": "2026-12-13T08:31:08.262748+00:00",
+      "index_attempted_at": "2026-12-14T00:47:28.346895+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -293,7 +280,7 @@
       "index_version": "c2d178970830",
       "roll_count": 30,
       "index_built_at": "2026-11-18T13:53:13.012326+00:00",
-      "index_attempted_at": "2026-12-13T08:31:08.601732+00:00",
+      "index_attempted_at": "2026-12-14T00:47:29.121620+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -513,7 +500,7 @@
       "source_id": "tnpsc",
       "official_pdf": "https://www.tnpsc.gov.in/document/finalresult/CTS-II_Phase_II-PUB_LIST.pdf",
       "official_page": null,
-      "index_attempted_at": "2026-12-06T19:14:38.492395+00:00",
+      "index_attempted_at": "2026-12-14T00:47:25.484455+00:00",
       "index_skipped": "too few rolls"
     },
     {

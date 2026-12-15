@@ -1,7 +1,7 @@
 {
-  "revision": 33,
+  "revision": 34,
   "source": "official commission websites",
-  "fetched_at": "2026-12-14T15:32:46.752Z",
+  "fetched_at": "2026-12-15T12:36:37.526Z",
   "sources": [
     {
       "id": "ssc",
@@ -9,9 +9,9 @@
       "category": "ssc",
       "homepage": "https://ssc.gov.in/",
       "status": "ok",
-      "rows": 16,
-      "checked_at": "2026-12-14T15:32:27.866Z",
-      "elapsed_ms": 1433
+      "rows": 15,
+      "checked_at": "2026-12-15T12:36:18.740Z",
+      "elapsed_ms": 1200
     },
     {
       "id": "upsc",
@@ -20,8 +20,8 @@
       "homepage": "https://www.upsc.gov.in",
       "status": "empty",
       "rows": 8,
-      "checked_at": "2026-12-14T15:32:29.114Z",
-      "elapsed_ms": 1248
+      "checked_at": "2026-12-15T12:36:19.618Z",
+      "elapsed_ms": 878
     },
     {
       "id": "ibps",
@@ -30,8 +30,8 @@
       "homepage": "https://www.ibps.in",
       "status": "unavailable",
       "rows": 0,
-      "checked_at": "2026-12-14T15:32:34.590Z",
-      "elapsed_ms": 5476,
+      "checked_at": "2026-12-15T12:36:25.158Z",
+      "elapsed_ms": 5540,
       "reason": "timeout"
     },
     {
@@ -41,8 +41,8 @@
       "homepage": "https://www.tnpsc.gov.in",
       "status": "ok",
       "rows": 10,
-      "checked_at": "2026-12-14T15:32:36.264Z",
-      "elapsed_ms": 1674
+      "checked_at": "2026-12-15T12:36:27.037Z",
+      "elapsed_ms": 1878
     },
     {
       "id": "railways",
@@ -51,8 +51,8 @@
       "homepage": "https://rrbchennai.gov.in",
       "status": "unavailable",
       "rows": 0,
-      "checked_at": "2026-12-14T15:32:46.751Z",
-      "elapsed_ms": 10487,
+      "checked_at": "2026-12-15T12:36:37.526Z",
+      "elapsed_ms": 10489,
       "reason": "fetch failed"
     }
   ],
@@ -160,18 +160,6 @@
       "pdf_size": "0.1 MB"
     },
     {
-      "exam_id": "ctgd1yln49o2026_y89fpqyet8skzs4i1y96a",
-      "category": "ssc",
-      "exam_name": "Important Notice - Change in PET/PST Centre of candidates in Constable (GD) in Central Armed \u2026",
-      "context": "Notice board \u00b7 ssc.gov.in",
-      "status": "awaited",
-      "published_at": "2026-11-25T12:13:36.519Z",
-      "source": "ssc.gov.in",
-      "source_id": "ssc",
-      "official_pdf": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important%20notice%20GD%20Constable%202026_25112026.pdf",
-      "pdf_size": "0.3 MB"
-    },
-    {
       "exam_id": "upsc_whats_new_civil_services_main_examination_20_016429",
       "category": "upsc",
       "exam_name": "Written Result (with name): Civil Services (Main) Examination, 2026",
@@ -186,7 +174,7 @@
       "index_version": "925cac9b6eca",
       "roll_count": 2526,
       "index_built_at": "2026-11-18T13:52:33.458294+00:00",
-      "index_attempted_at": "2026-12-14T15:32:50.972487+00:00",
+      "index_attempted_at": "2026-12-15T12:36:38.229293+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -204,7 +192,7 @@
       "index_version": "69124eb1ba08",
       "roll_count": 2526,
       "index_built_at": "2026-11-18T13:52:44.310147+00:00",
-      "index_attempted_at": "2026-12-14T15:32:51.349560+00:00",
+      "index_attempted_at": "2026-12-15T12:36:38.643165+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -222,7 +210,7 @@
       "index_version": "a7f78aa2e437",
       "roll_count": 8956,
       "index_built_at": "2026-11-18T13:52:49.530849+00:00",
-      "index_attempted_at": "2026-12-14T15:32:51.819446+00:00",
+      "index_attempted_at": "2026-12-15T12:36:39.367062+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -240,7 +228,7 @@
       "index_version": "cc8869a512e9",
       "roll_count": 181,
       "index_built_at": "2026-11-18T13:52:52.663539+00:00",
-      "index_attempted_at": "2026-12-14T15:32:52.230205+00:00",
+      "index_attempted_at": "2026-12-15T12:36:39.782645+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -258,7 +246,7 @@
       "index_version": "b0d23d22572d",
       "roll_count": 8956,
       "index_built_at": "2026-11-18T13:53:05.137970+00:00",
-      "index_attempted_at": "2026-12-14T15:32:52.597810+00:00",
+      "index_attempted_at": "2026-12-15T12:36:40.184057+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -276,7 +264,7 @@
       "index_version": "d6f2938ee575",
       "roll_count": 66,
       "index_built_at": "2026-11-18T13:53:08.323217+00:00",
-      "index_attempted_at": "2026-12-14T15:32:52.979994+00:00",
+      "index_attempted_at": "2026-12-15T12:36:40.578870+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -294,7 +282,7 @@
       "index_version": "c2d178970830",
       "roll_count": 30,
       "index_built_at": "2026-11-18T13:53:13.012326+00:00",
-      "index_attempted_at": "2026-12-14T15:32:53.361760+00:00",
+      "index_attempted_at": "2026-12-15T12:36:41.021726+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -312,7 +300,7 @@
       "index_version": "a72be242486a",
       "roll_count": 617,
       "index_built_at": "2026-11-18T13:53:16.608795+00:00",
-      "index_attempted_at": "2026-12-13T08:31:08.884342+00:00",
+      "index_attempted_at": "2026-12-15T12:36:41.430100+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {

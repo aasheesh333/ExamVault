@@ -1,7 +1,7 @@
 {
-  "revision": 38,
+  "revision": 39,
   "source": "official commission websites",
-  "fetched_at": "2026-12-17T12:52:38.032Z",
+  "fetched_at": "2026-12-17T18:21:47.214Z",
   "sources": [
     {
       "id": "ssc",
@@ -10,8 +10,8 @@
       "homepage": "https://ssc.gov.in/",
       "status": "unavailable",
       "rows": 0,
-      "checked_at": "2026-12-17T12:52:18.344Z",
-      "elapsed_ms": 10605,
+      "checked_at": "2026-12-17T18:21:31.011Z",
+      "elapsed_ms": 10632,
       "reason": "fetch failed"
     },
     {
@@ -21,19 +21,19 @@
       "homepage": "https://www.upsc.gov.in",
       "status": "empty",
       "rows": 8,
-      "checked_at": "2026-12-17T12:52:20.403Z",
-      "elapsed_ms": 2058
+      "checked_at": "2026-12-17T18:21:32.757Z",
+      "elapsed_ms": 1745
     },
     {
       "id": "ibps",
       "label": "IBPS",
       "category": "banking",
       "homepage": "https://www.ibps.in",
-      "status": "unavailable",
-      "rows": 0,
-      "checked_at": "2026-12-17T12:52:25.901Z",
-      "elapsed_ms": 5498,
-      "reason": "timeout"
+      "status": "ok",
+      "rows": 1,
+      "checked_at": "2026-12-17T18:21:35.025Z",
+      "elapsed_ms": 2266,
+      "note": "TLS chain completed with a pinned GlobalSign intermediate"
     },
     {
       "id": "tnpsc",
@@ -42,8 +42,8 @@
       "homepage": "https://www.tnpsc.gov.in",
       "status": "ok",
       "rows": 10,
-      "checked_at": "2026-12-17T12:52:27.546Z",
-      "elapsed_ms": 1645
+      "checked_at": "2026-12-17T18:21:36.726Z",
+      "elapsed_ms": 1701
     },
     {
       "id": "railways",
@@ -52,12 +52,25 @@
       "homepage": "https://rrbchennai.gov.in",
       "status": "unavailable",
       "rows": 0,
-      "checked_at": "2026-12-17T12:52:38.031Z",
-      "elapsed_ms": 10484,
+      "checked_at": "2026-12-17T18:21:47.214Z",
+      "elapsed_ms": 10488,
       "reason": "fetch failed"
     }
   ],
   "updates": [
+    {
+      "exam_id": "ibps_dpa_recruitment_of_aee_and_atm_2026_01_04",
+      "category": "banking",
+      "exam_name": "DPA \u2014 Recruitment of AEE and ATM",
+      "context": "Registration closed 4 Jan 2026",
+      "status": "awaited",
+      "deadline": "2026-01-04",
+      "published_at": "2026-12-05T00:00:00.000Z",
+      "source": "ibps.in",
+      "source_id": "ibps",
+      "official_pdf": null,
+      "official_page": "https://ibpsreg.ibps.in/dpaaaesep26/"
+    },
     {
       "exam_id": "tnpsc_11_2024_combined_technical_services_examination_in",
       "category": "state_psc",
@@ -89,7 +102,7 @@
       "index_version": "925cac9b6eca",
       "roll_count": 2526,
       "index_built_at": "2026-11-18T13:52:33.458294+00:00",
-      "index_attempted_at": "2026-12-17T12:52:54.033082+00:00",
+      "index_attempted_at": "2026-12-17T18:22:06.479889+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -107,7 +120,7 @@
       "index_version": "69124eb1ba08",
       "roll_count": 2526,
       "index_built_at": "2026-11-18T13:52:44.310147+00:00",
-      "index_attempted_at": "2026-12-17T12:53:01.744442+00:00",
+      "index_attempted_at": "2026-12-17T18:22:08.846312+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -125,7 +138,7 @@
       "index_version": "a7f78aa2e437",
       "roll_count": 8956,
       "index_built_at": "2026-11-18T13:52:49.530849+00:00",
-      "index_attempted_at": "2026-12-17T12:53:08.121704+00:00",
+      "index_attempted_at": "2026-12-17T18:22:13.544650+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -143,7 +156,7 @@
       "index_version": "cc8869a512e9",
       "roll_count": 181,
       "index_built_at": "2026-11-18T13:52:52.663539+00:00",
-      "index_attempted_at": "2026-12-17T12:53:12.881738+00:00",
+      "index_attempted_at": "2026-12-17T18:22:19.241718+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -292,7 +305,11 @@
       "source": "tnpsc.gov.in",
       "source_id": "tnpsc",
       "official_pdf": "https://www.tnpsc.gov.in/document/finalresult/16_2024_GROUP_VA_PUBLICATION%20_LIST.pdf",
-      "official_page": null
+      "official_page": null,
+      "index_available": true,
+      "index_version": "9f9babf37b55",
+      "roll_count": 35,
+      "index_built_at": "2026-12-17T18:21:50.113859+00:00"
     },
     {
       "exam_id": "tnpsc_12_2024_combined_technical_services_examination_in",
@@ -304,7 +321,9 @@
       "source": "tnpsc.gov.in",
       "source_id": "tnpsc",
       "official_pdf": "https://www.tnpsc.gov.in/document/finalresult/CTS-II_Phase_II-PUB_LIST.pdf",
-      "official_page": null
+      "official_page": null,
+      "index_attempted_at": "2026-12-17T18:22:08.460728+00:00",
+      "index_skipped": "too few rolls"
     },
     {
       "exam_id": "tnpsc_04_2024_combined_civil_services_examination_i_in_g",
@@ -316,7 +335,11 @@
       "source": "tnpsc.gov.in",
       "source_id": "tnpsc",
       "official_pdf": "https://www.tnpsc.gov.in/document/finalresult/PUB_LIST_04_2024.pdf",
-      "official_page": null
+      "official_page": null,
+      "index_available": true,
+      "index_version": "96dc6cea8bdf",
+      "roll_count": 89,
+      "index_built_at": "2026-12-17T18:22:11.037226+00:00"
     },
     {
       "exam_id": "tnpsc_05_2024_combined_civil_services_examination_in_gro",
@@ -328,7 +351,11 @@
       "source": "tnpsc.gov.in",
       "source_id": "tnpsc",
       "official_pdf": "https://www.tnpsc.gov.in/document/finalresult/AC_HRCE_Publication_Revised_List.pdf",
-      "official_page": null
+      "official_page": null,
+      "index_available": true,
+      "index_version": "1953aa4c7731",
+      "roll_count": 31,
+      "index_built_at": "2026-12-17T18:22:15.472181+00:00"
     },
     {
       "exam_id": "tnpsc_07_2024_combined_technical_services_examination_in",

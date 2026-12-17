@@ -1,7 +1,7 @@
 {
   "revision": 39,
   "source": "official commission websites",
-  "fetched_at": "2026-12-17T18:21:47.214Z",
+  "fetched_at": "2026-12-17T22:45:37.792Z",
   "sources": [
     {
       "id": "ssc",
@@ -10,8 +10,8 @@
       "homepage": "https://ssc.gov.in/",
       "status": "unavailable",
       "rows": 0,
-      "checked_at": "2026-12-17T18:21:31.011Z",
-      "elapsed_ms": 10632,
+      "checked_at": "2026-12-17T22:45:21.106Z",
+      "elapsed_ms": 10530,
       "reason": "fetch failed"
     },
     {
@@ -21,8 +21,8 @@
       "homepage": "https://www.upsc.gov.in",
       "status": "empty",
       "rows": 8,
-      "checked_at": "2026-12-17T18:21:32.757Z",
-      "elapsed_ms": 1745
+      "checked_at": "2026-12-17T22:45:23.154Z",
+      "elapsed_ms": 2048
     },
     {
       "id": "ibps",
@@ -31,8 +31,8 @@
       "homepage": "https://www.ibps.in",
       "status": "ok",
       "rows": 1,
-      "checked_at": "2026-12-17T18:21:35.025Z",
-      "elapsed_ms": 2266,
+      "checked_at": "2026-12-17T22:45:25.587Z",
+      "elapsed_ms": 2433,
       "note": "TLS chain completed with a pinned GlobalSign intermediate"
     },
     {
@@ -42,8 +42,8 @@
       "homepage": "https://www.tnpsc.gov.in",
       "status": "ok",
       "rows": 10,
-      "checked_at": "2026-12-17T18:21:36.726Z",
-      "elapsed_ms": 1701
+      "checked_at": "2026-12-17T22:45:27.304Z",
+      "elapsed_ms": 1717
     },
     {
       "id": "railways",
@@ -52,8 +52,8 @@
       "homepage": "https://rrbchennai.gov.in",
       "status": "unavailable",
       "rows": 0,
-      "checked_at": "2026-12-17T18:21:47.214Z",
-      "elapsed_ms": 10488,
+      "checked_at": "2026-12-17T22:45:37.791Z",
+      "elapsed_ms": 10487,
       "reason": "fetch failed"
     }
   ],
@@ -102,7 +102,7 @@
       "index_version": "925cac9b6eca",
       "roll_count": 2526,
       "index_built_at": "2026-11-18T13:52:33.458294+00:00",
-      "index_attempted_at": "2026-12-17T18:22:06.479889+00:00",
+      "index_attempted_at": "2026-12-17T22:45:52.651444+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -120,7 +120,7 @@
       "index_version": "69124eb1ba08",
       "roll_count": 2526,
       "index_built_at": "2026-11-18T13:52:44.310147+00:00",
-      "index_attempted_at": "2026-12-17T18:22:08.846312+00:00",
+      "index_attempted_at": "2026-12-17T22:45:52.990860+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -138,7 +138,7 @@
       "index_version": "a7f78aa2e437",
       "roll_count": 8956,
       "index_built_at": "2026-11-18T13:52:49.530849+00:00",
-      "index_attempted_at": "2026-12-17T18:22:13.544650+00:00",
+      "index_attempted_at": "2026-12-17T22:45:53.298231+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -156,7 +156,7 @@
       "index_version": "cc8869a512e9",
       "roll_count": 181,
       "index_built_at": "2026-11-18T13:52:52.663539+00:00",
-      "index_attempted_at": "2026-12-17T18:22:19.241718+00:00",
+      "index_attempted_at": "2026-12-17T22:45:53.600333+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -174,7 +174,7 @@
       "index_version": "b0d23d22572d",
       "roll_count": 8956,
       "index_built_at": "2026-11-18T13:53:05.137970+00:00",
-      "index_attempted_at": "2026-12-17T05:41:38.622941+00:00",
+      "index_attempted_at": "2026-12-17T22:45:53.943329+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -192,7 +192,7 @@
       "index_version": "d6f2938ee575",
       "roll_count": 66,
       "index_built_at": "2026-11-18T13:53:08.323217+00:00",
-      "index_attempted_at": "2026-12-17T05:41:38.965351+00:00",
+      "index_attempted_at": "2026-12-17T22:45:54.243185+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -210,7 +210,7 @@
       "index_version": "c2d178970830",
       "roll_count": 30,
       "index_built_at": "2026-11-18T13:53:13.012326+00:00",
-      "index_attempted_at": "2026-12-17T05:41:39.295439+00:00",
+      "index_attempted_at": "2026-12-17T22:45:54.544032+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -367,7 +367,11 @@
       "source": "tnpsc.gov.in",
       "source_id": "tnpsc",
       "official_pdf": "https://www.tnpsc.gov.in/document/finalresult/PUB_ACC_LEGAL.pdf",
-      "official_page": null
+      "official_page": null,
+      "index_available": true,
+      "index_version": "c0da75a89cac",
+      "roll_count": 44,
+      "index_built_at": "2026-12-17T22:45:40.114330+00:00"
     }
   ]
 }

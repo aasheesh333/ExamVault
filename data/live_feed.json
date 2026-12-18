@@ -1,7 +1,7 @@
 {
-  "revision": 39,
+  "revision": 40,
   "source": "official commission websites",
-  "fetched_at": "2026-12-18T16:12:04.293Z",
+  "fetched_at": "2026-12-18T21:06:34.658Z",
   "sources": [
     {
       "id": "ssc",
@@ -10,8 +10,8 @@
       "homepage": "https://ssc.gov.in/",
       "status": "unavailable",
       "rows": 0,
-      "checked_at": "2026-12-18T16:11:47.656Z",
-      "elapsed_ms": 10524,
+      "checked_at": "2026-12-18T21:06:08.723Z",
+      "elapsed_ms": 10573,
       "reason": "fetch failed"
     },
     {
@@ -21,8 +21,8 @@
       "homepage": "https://www.upsc.gov.in",
       "status": "empty",
       "rows": 8,
-      "checked_at": "2026-12-18T16:11:49.324Z",
-      "elapsed_ms": 1667
+      "checked_at": "2026-12-18T21:06:10.747Z",
+      "elapsed_ms": 2023
     },
     {
       "id": "ibps",
@@ -31,8 +31,8 @@
       "homepage": "https://www.ibps.in",
       "status": "ok",
       "rows": 1,
-      "checked_at": "2026-12-18T16:11:51.831Z",
-      "elapsed_ms": 2505,
+      "checked_at": "2026-12-18T21:06:13.671Z",
+      "elapsed_ms": 2924,
       "note": "TLS chain completed with a pinned GlobalSign intermediate"
     },
     {
@@ -40,10 +40,11 @@
       "label": "TNPSC",
       "category": "state_psc",
       "homepage": "https://www.tnpsc.gov.in",
-      "status": "ok",
-      "rows": 10,
-      "checked_at": "2026-12-18T16:11:53.804Z",
-      "elapsed_ms": 1973
+      "status": "unavailable",
+      "rows": 0,
+      "checked_at": "2026-12-18T21:06:24.164Z",
+      "elapsed_ms": 10493,
+      "reason": "fetch failed"
     },
     {
       "id": "railways",
@@ -52,8 +53,8 @@
       "homepage": "https://rrbchennai.gov.in",
       "status": "unavailable",
       "rows": 0,
-      "checked_at": "2026-12-18T16:12:04.292Z",
-      "elapsed_ms": 10488,
+      "checked_at": "2026-12-18T21:06:34.658Z",
+      "elapsed_ms": 10494,
       "reason": "fetch failed"
     }
   ],
@@ -102,7 +103,7 @@
       "index_version": "925cac9b6eca",
       "roll_count": 2526,
       "index_built_at": "2026-11-18T13:52:33.458294+00:00",
-      "index_attempted_at": "2026-12-18T16:12:04.733193+00:00",
+      "index_attempted_at": "2026-12-18T21:06:35.434862+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -120,7 +121,7 @@
       "index_version": "69124eb1ba08",
       "roll_count": 2526,
       "index_built_at": "2026-11-18T13:52:44.310147+00:00",
-      "index_attempted_at": "2026-12-18T16:12:05.086285+00:00",
+      "index_attempted_at": "2026-12-18T21:06:35.784450+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -138,7 +139,7 @@
       "index_version": "a7f78aa2e437",
       "roll_count": 8956,
       "index_built_at": "2026-11-18T13:52:49.530849+00:00",
-      "index_attempted_at": "2026-12-18T16:12:05.415613+00:00",
+      "index_attempted_at": "2026-12-18T21:06:36.107422+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -156,7 +157,7 @@
       "index_version": "cc8869a512e9",
       "roll_count": 181,
       "index_built_at": "2026-11-18T13:52:52.663539+00:00",
-      "index_attempted_at": "2026-12-18T16:12:05.770824+00:00",
+      "index_attempted_at": "2026-12-18T21:06:36.428617+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -174,7 +175,7 @@
       "index_version": "b0d23d22572d",
       "roll_count": 8956,
       "index_built_at": "2026-11-18T13:53:05.137970+00:00",
-      "index_attempted_at": "2026-12-18T16:12:06.141159+00:00",
+      "index_attempted_at": "2026-12-18T21:06:36.762735+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -192,7 +193,7 @@
       "index_version": "d6f2938ee575",
       "roll_count": 66,
       "index_built_at": "2026-11-18T13:53:08.323217+00:00",
-      "index_attempted_at": "2026-12-18T16:12:06.455855+00:00",
+      "index_attempted_at": "2026-12-18T21:06:37.110148+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -210,7 +211,7 @@
       "index_version": "c2d178970830",
       "roll_count": 30,
       "index_built_at": "2026-11-18T13:53:13.012326+00:00",
-      "index_attempted_at": "2026-12-18T16:12:06.827709+00:00",
+      "index_attempted_at": "2026-12-18T21:06:37.447673+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -228,150 +229,8 @@
       "index_version": "a72be242486a",
       "roll_count": 617,
       "index_built_at": "2026-11-18T13:53:16.608795+00:00",
-      "index_attempted_at": "2026-12-18T16:12:07.197642+00:00",
+      "index_attempted_at": "2026-12-18T21:06:37.775109+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
-    },
-    {
-      "exam_id": "tnpsc_13_2024_assistant_public_prosecutor_in_grade_ii",
-      "category": "state_psc",
-      "exam_name": "TNPSC 13/2024 \u00b7 ASSISTANT PUBLIC PROSECUTOR IN GRADE II",
-      "context": "Final result list \u00b7 13/2024",
-      "status": "result_out",
-      "published_at": "2026-01-20T00:00:00.000Z",
-      "source": "tnpsc.gov.in",
-      "source_id": "tnpsc",
-      "official_pdf": "https://www.tnpsc.gov.in/document/finalresult/PUB_LIST_APP_13_2024%20updated.pdf",
-      "official_page": null,
-      "index_available": true,
-      "index_version": "04c8689c01e3",
-      "roll_count": 81,
-      "index_built_at": "2026-12-17T12:52:40.585715+00:00"
-    },
-    {
-      "exam_id": "tnpsc_01_2024_combined_civil_services_examination_iv_in_",
-      "category": "state_psc",
-      "exam_name": "TNPSC 01/2024 \u00b7 COMBINED CIVIL SERVICES EXAMINATION-IV IN GROUP-IV SERVICES",
-      "context": "Final result list \u00b7 01/2024",
-      "status": "result_out",
-      "published_at": "2025-12-18T00:00:00.000Z",
-      "source": "tnpsc.gov.in",
-      "source_id": "tnpsc",
-      "official_pdf": "https://www.tnpsc.gov.in/document/finalresult/01_2024_GRP_IV_JA_TYPIST_STENO_TYPIST_PUB_LIST.pdf",
-      "official_page": null,
-      "index_available": true,
-      "index_version": "8ebf9585bc0b",
-      "roll_count": 7664,
-      "index_built_at": "2026-12-17T12:52:59.307593+00:00"
-    },
-    {
-      "exam_id": "tnpsc_08_2024_combined_civil_services_examination_ii_in_",
-      "category": "state_psc",
-      "exam_name": "TNPSC 08/2024 \u00b7 COMBINED CIVIL SERVICES EXAMINATION- II IN GROUP II AND IIA SERVICES",
-      "context": "Final result list \u00b7 08/2024",
-      "status": "result_out",
-      "published_at": "2025-12-11T00:00:00.000Z",
-      "source": "tnpsc.gov.in",
-      "source_id": "tnpsc",
-      "official_pdf": "https://www.tnpsc.gov.in/document/finalresult/08_2024_GR_II_IIA_PUB_LIST.pdf",
-      "official_page": null,
-      "index_available": true,
-      "index_version": "5647a7f6f8bb",
-      "roll_count": 2628,
-      "index_built_at": "2026-12-17T12:53:05.406475+00:00"
-    },
-    {
-      "exam_id": "tnpsc_09_2024_combined_technical_services_examination_in",
-      "category": "state_psc",
-      "exam_name": "TNPSC 09/2024 \u00b7 COMBINED TECHNICAL SERVICES EXAMINATION IN NON-INTERVIEW POSTS",
-      "context": "Final result list \u00b7 09/2024",
-      "status": "result_out",
-      "published_at": "2025-11-21T00:00:00.000Z",
-      "source": "tnpsc.gov.in",
-      "source_id": "tnpsc",
-      "official_pdf": "https://www.tnpsc.gov.in/document/finalresult/09_2024_CTS_DEGREE_PUB_LIST_2_21112025.pdf",
-      "official_page": null,
-      "index_available": true,
-      "index_version": "9107ff277416",
-      "roll_count": 136,
-      "index_built_at": "2026-12-17T12:53:10.391640+00:00"
-    },
-    {
-      "exam_id": "tnpsc_16_2024_combined_civil_services_examination_in_gro",
-      "category": "state_psc",
-      "exam_name": "TNPSC 16/2024 \u00b7 COMBINED CIVIL SERVICES EXAMINATION IN GROUP VA SERVICES",
-      "context": "Final result list \u00b7 16/2024",
-      "status": "result_out",
-      "published_at": "2025-10-09T00:00:00.000Z",
-      "source": "tnpsc.gov.in",
-      "source_id": "tnpsc",
-      "official_pdf": "https://www.tnpsc.gov.in/document/finalresult/16_2024_GROUP_VA_PUBLICATION%20_LIST.pdf",
-      "official_page": null,
-      "index_available": true,
-      "index_version": "9f9babf37b55",
-      "roll_count": 35,
-      "index_built_at": "2026-12-17T18:21:50.113859+00:00"
-    },
-    {
-      "exam_id": "tnpsc_12_2024_combined_technical_services_examination_in",
-      "category": "state_psc",
-      "exam_name": "TNPSC 12/2024 \u00b7 COMBINED TECHNICAL SERVICES EXAMINATION IN INTERVIEW POSTS - II",
-      "context": "Final result list \u00b7 12/2024",
-      "status": "result_out",
-      "published_at": "2025-09-10T00:00:00.000Z",
-      "source": "tnpsc.gov.in",
-      "source_id": "tnpsc",
-      "official_pdf": "https://www.tnpsc.gov.in/document/finalresult/CTS-II_Phase_II-PUB_LIST.pdf",
-      "official_page": null,
-      "index_attempted_at": "2026-12-17T18:22:08.460728+00:00",
-      "index_skipped": "too few rolls"
-    },
-    {
-      "exam_id": "tnpsc_04_2024_combined_civil_services_examination_i_in_g",
-      "category": "state_psc",
-      "exam_name": "TNPSC 04/2024 \u00b7 COMBINED CIVIL SERVICES EXAMINATION-I IN GROUP-I SERVICES",
-      "context": "Final result list \u00b7 04/2024",
-      "status": "result_out",
-      "published_at": "2025-05-15T00:00:00.000Z",
-      "source": "tnpsc.gov.in",
-      "source_id": "tnpsc",
-      "official_pdf": "https://www.tnpsc.gov.in/document/finalresult/PUB_LIST_04_2024.pdf",
-      "official_page": null,
-      "index_available": true,
-      "index_version": "96dc6cea8bdf",
-      "roll_count": 89,
-      "index_built_at": "2026-12-17T18:22:11.037226+00:00"
-    },
-    {
-      "exam_id": "tnpsc_05_2024_combined_civil_services_examination_in_gro",
-      "category": "state_psc",
-      "exam_name": "TNPSC 05/2024 \u00b7 COMBINED CIVIL SERVICES EXAMINATION- IN Group I-B and I-C Services",
-      "context": "Final result list \u00b7 05/2024",
-      "status": "result_out",
-      "published_at": "2025-05-08T00:00:00.000Z",
-      "source": "tnpsc.gov.in",
-      "source_id": "tnpsc",
-      "official_pdf": "https://www.tnpsc.gov.in/document/finalresult/AC_HRCE_Publication_Revised_List.pdf",
-      "official_page": null,
-      "index_available": true,
-      "index_version": "1953aa4c7731",
-      "roll_count": 31,
-      "index_built_at": "2026-12-17T18:22:15.472181+00:00"
-    },
-    {
-      "exam_id": "tnpsc_07_2024_combined_technical_services_examination_in",
-      "category": "state_psc",
-      "exam_name": "TNPSC 07/2024 \u00b7 Combined Technical Services Examination IN Interview Posts",
-      "context": "Final result list \u00b7 07/2024",
-      "status": "result_out",
-      "published_at": "2025-02-27T00:00:00.000Z",
-      "source": "tnpsc.gov.in",
-      "source_id": "tnpsc",
-      "official_pdf": "https://www.tnpsc.gov.in/document/finalresult/PUB_ACC_LEGAL.pdf",
-      "official_page": null,
-      "index_available": true,
-      "index_version": "c0da75a89cac",
-      "roll_count": 44,
-      "index_built_at": "2026-12-17T22:45:40.114330+00:00"
     }
   ]
 }

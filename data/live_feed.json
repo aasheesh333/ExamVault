@@ -1,7 +1,7 @@
 {
   "revision": 39,
   "source": "official commission websites",
-  "fetched_at": "2026-12-18T02:10:15.910Z",
+  "fetched_at": "2026-12-18T09:27:00.596Z",
   "sources": [
     {
       "id": "ssc",
@@ -10,8 +10,8 @@
       "homepage": "https://ssc.gov.in/",
       "status": "unavailable",
       "rows": 0,
-      "checked_at": "2026-12-18T02:09:59.351Z",
-      "elapsed_ms": 10841,
+      "checked_at": "2026-12-18T09:26:44.885Z",
+      "elapsed_ms": 10566,
       "reason": "fetch failed"
     },
     {
@@ -21,8 +21,8 @@
       "homepage": "https://www.upsc.gov.in",
       "status": "empty",
       "rows": 8,
-      "checked_at": "2026-12-18T02:10:00.396Z",
-      "elapsed_ms": 1044
+      "checked_at": "2026-12-18T09:26:46.539Z",
+      "elapsed_ms": 1653
     },
     {
       "id": "ibps",
@@ -31,8 +31,8 @@
       "homepage": "https://www.ibps.in",
       "status": "ok",
       "rows": 1,
-      "checked_at": "2026-12-18T02:10:03.529Z",
-      "elapsed_ms": 3132,
+      "checked_at": "2026-12-18T09:26:48.248Z",
+      "elapsed_ms": 1708,
       "note": "TLS chain completed with a pinned GlobalSign intermediate"
     },
     {
@@ -42,8 +42,8 @@
       "homepage": "https://www.tnpsc.gov.in",
       "status": "ok",
       "rows": 10,
-      "checked_at": "2026-12-18T02:10:05.423Z",
-      "elapsed_ms": 1894
+      "checked_at": "2026-12-18T09:26:50.108Z",
+      "elapsed_ms": 1860
     },
     {
       "id": "railways",
@@ -52,8 +52,8 @@
       "homepage": "https://rrbchennai.gov.in",
       "status": "unavailable",
       "rows": 0,
-      "checked_at": "2026-12-18T02:10:15.909Z",
-      "elapsed_ms": 10486,
+      "checked_at": "2026-12-18T09:27:00.595Z",
+      "elapsed_ms": 10487,
       "reason": "fetch failed"
     }
   ],
@@ -102,7 +102,7 @@
       "index_version": "925cac9b6eca",
       "roll_count": 2526,
       "index_built_at": "2026-11-18T13:52:33.458294+00:00",
-      "index_attempted_at": "2026-12-18T02:10:16.384022+00:00",
+      "index_attempted_at": "2026-12-18T09:27:01.142960+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -120,7 +120,7 @@
       "index_version": "69124eb1ba08",
       "roll_count": 2526,
       "index_built_at": "2026-11-18T13:52:44.310147+00:00",
-      "index_attempted_at": "2026-12-18T02:10:16.757133+00:00",
+      "index_attempted_at": "2026-12-18T09:27:01.548472+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -138,7 +138,7 @@
       "index_version": "a7f78aa2e437",
       "roll_count": 8956,
       "index_built_at": "2026-11-18T13:52:49.530849+00:00",
-      "index_attempted_at": "2026-12-18T02:10:17.076682+00:00",
+      "index_attempted_at": "2026-12-18T09:27:01.917318+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -156,7 +156,7 @@
       "index_version": "cc8869a512e9",
       "roll_count": 181,
       "index_built_at": "2026-11-18T13:52:52.663539+00:00",
-      "index_attempted_at": "2026-12-18T02:10:17.414855+00:00",
+      "index_attempted_at": "2026-12-18T09:27:02.309942+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -174,7 +174,7 @@
       "index_version": "b0d23d22572d",
       "roll_count": 8956,
       "index_built_at": "2026-11-18T13:53:05.137970+00:00",
-      "index_attempted_at": "2026-12-18T02:10:17.725547+00:00",
+      "index_attempted_at": "2026-12-18T09:27:02.769234+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -192,7 +192,7 @@
       "index_version": "d6f2938ee575",
       "roll_count": 66,
       "index_built_at": "2026-11-18T13:53:08.323217+00:00",
-      "index_attempted_at": "2026-12-18T02:10:18.032140+00:00",
+      "index_attempted_at": "2026-12-18T09:27:03.158668+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -210,7 +210,7 @@
       "index_version": "c2d178970830",
       "roll_count": 30,
       "index_built_at": "2026-11-18T13:53:13.012326+00:00",
-      "index_attempted_at": "2026-12-18T02:10:18.336672+00:00",
+      "index_attempted_at": "2026-12-18T09:27:03.552629+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -228,7 +228,7 @@
       "index_version": "a72be242486a",
       "roll_count": 617,
       "index_built_at": "2026-11-18T13:53:16.608795+00:00",
-      "index_attempted_at": "2026-12-18T02:10:18.645567+00:00",
+      "index_attempted_at": "2026-12-18T09:27:03.938108+00:00",
       "index_skipped": "HTTPError: HTTP Error 404: Not Found"
     },
     {
